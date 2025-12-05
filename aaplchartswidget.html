@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AAPL Advanced Chart Widget</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      background: #0F0F0F;
+    }
+    .widget-wrapper {
+      height: 100%;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="widget-wrapper">
+    <!-- TradingView Widget BEGIN -->
+    <div class="tradingview-widget-container" style="height:100%;width:100%">
+      <div class="tradingview-widget-container__widget" style="height:calc(100% - 32px);width:100%"></div>
+      <div class="tradingview-widget-copyright">
+        <a href="https://www.tradingview.com/symbols/NASDAQ-AAPL/" rel="noopener nofollow" target="_blank">
+          <span class="blue-text">AAPL stock chart</span>
+        </a><span class="trademark"> by TradingView</span>
+      </div>
+
+      <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+      {
+        "allow_symbol_change": true,
+        "calendar": false,
+        "details": false,
+        "hide_side_toolbar": false,
+        "hide_top_toolbar": false,
+        "hide_legend": false,
+        "hide_volume": false,
+        "hotlist": false,
+        "interval": "D",
+        "locale": "en",
+        "save_image": true,
+        "style": "1",
+        "symbol": "NASDAQ:AAPL",
+        "theme": "dark",
+        "timezone": "Etc/UTC",
+        "backgroundColor": "#0F0F0F",
+        "gridColor": "rgba(242, 242, 242, 0.06)",
+        "watchlist": [],
+        "withdateranges": false,
+
+        "compareSymbols": [
+          { "symbol": "BITSTAMP:BTCUSD", "position": "SameScale" },
+          { "symbol": "BITSTAMP:ETHUSD", "position": "SameScale" },
+          { "symbol": "NYSE:LMND", "position": "SameScale" },
+          { "symbol": "NYSE:PATH", "position": "SameScale" },
+          { "symbol": "NYSE:ZETA", "position": "SameScale" },
+          { "symbol": "NYSE:NU", "position": "SameScale" },
+          { "symbol": "NASDAQ:TSLA", "position": "SameScale" },
+          { "symbol": "NASDAQ:DLO", "position": "SameScale" },
+          { "symbol": "NASDAQ:PLTR", "position": "SameScale" },
+          { "symbol": "NASDAQ:MELI", "position": "SameScale" },
+          { "symbol": "NYSE:XPEV", "position": "SameScale" },
+          { "symbol": "NASDAQ:GRAB", "position": "SameScale" },
+          { "symbol": "NASDAQ:FLNC", "position": "SameScale" },
+          { "symbol": "NASDAQ:RXRX", "position": "SameScale" },
+          { "symbol": "NYSE:OSCR", "position": "SameScale" },
+          { "symbol": "NYSE:HIMS", "position": "SameScale" },
+          { "symbol": "NASDAQ:TMDX", "position": "SameScale" },
+          { "symbol": "NASDAQ:CIFR", "position": "SameScale" },
+          { "symbol": "NASDAQ:IREN", "position": "SameScale" },
+          { "symbol": "NASDAQ:COIN", "position": "SameScale" },
+          { "symbol": "NASDAQ:SOFI", "position": "SameScale" },
+          { "symbol": "TSX:QQQQ", "position": "SameScale" },
+          { "symbol": "NASDAQ:WULF", "position": "SameScale" },
+          { "symbol": "NASDAQ:HOOD", "position": "SameScale" },
+          { "symbol": "AMEX:SPY", "position": "SameScale" },
+          { "symbol": "NASDAQ:ONDS", "position": "SameScale" },
+          { "symbol": "NASDAQ:CLSK", "position": "SameScale" },
+          { "symbol": "NASDAQ:BITF", "position": "SameScale" },
+          { "symbol": "NASDAQ:NBIS", "position": "SameScale" },
+          { "symbol": "NYSE:AMTM", "position": "SameScale" }
+        ],
+
+        "studies": [],
+        "autosize": true
+      }
+      </script>
+    </div>
+    <!-- TradingView Widget END -->
+  </div>
+</body>
+</html>
+
